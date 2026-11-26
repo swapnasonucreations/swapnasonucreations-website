@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swapna Sonu Fin Talks | Telugu Stock Market Courses & eBooks</title>
+<meta name="description" content="Swapna Sonu Fin Talks – Telugu stock market education courses and eBooks. Candlestick Mastery, The Trader's Mindset Mastery and more. Educational purpose only.">
+<meta property="og:title" content="Swapna Sonu Fin Talks – Courses & eBooks">
+<meta property="og:description" content="Telugu stock market education – courses and eBooks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://swapnasonucreations.com/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<meta property="og:image" content="https://swapnasonucreations.com/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#111a2e; --card:#151f36; --line:#24304d;
+    --gold:#f58220; --gold2:#ffa64d; --navy:#1f5784; --green:#22c58b; --text:#e9eefb; --muted:#9aa7c4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins','Anek Telugu',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .te{font-family:'Anek Telugu','Poppins',sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;letter-spacing:.3px}
+  .brand img{width:44px;height:44px;border-radius:50%}
+  .brand span{color:var(--gold)}
+  .nav-links{display:flex;gap:26px;font-size:.92rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--gold)}
+  @media(max-width:640px){.nav-links{display:none}}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;padding:90px 0 70px;text-align:center;
+    background:radial-gradient(900px 400px at 50% -10%,rgba(245,130,32,.16),transparent 70%),
+               radial-gradient(600px 300px at 90% 100%,rgba(31,87,132,.35),transparent 70%)}
+  .chart-bg{position:absolute;inset:auto 0 0 0;height:160px;opacity:.18;pointer-events:none}
+  .hero-logo{width:150px;height:150px;border-radius:50%;margin:0 auto 20px;display:block;filter:drop-shadow(0 14px 30px rgba(0,0,0,.45));animation:float 4s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-8px)}}
+  .tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.8rem;color:var(--gold2);background:var(--bg2);margin-bottom:22px}
+  .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;font-weight:700}
+  .hero h1 span{background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{max-width:640px;margin:18px auto 30px;color:var(--muted);font-size:1.05rem}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:10px;font-weight:600;font-size:.95rem;transition:.2s}
+  .btn-gold{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#fff}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(245,130,32,.35)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text);margin-left:10px}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+  /* Sections */
+  section{padding:70px 0}
+  .sec-head{text-align:center;margin-bottom:42px}
+  .sec-head h2{font-size:clamp(1.6rem,3.5vw,2.2rem)}
+  .sec-head p{color:var(--muted);margin-top:8px}
+
+  /* Products */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+  .card:hover{transform:translateY(-6px);border-color:rgba(245,130,32,.6);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .thumb{position:relative;background:var(--bg2);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .thumb.wide{aspect-ratio:16/9}
+  .thumb.book{aspect-ratio:16/9;padding:14px}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb.book img{width:auto;height:100%;object-fit:contain;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+  .thumb .ph{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:20px;
+    font-weight:700;font-size:1.2rem;color:var(--gold2);background:linear-gradient(135deg,#17233f,#0f1729)}
+  .thumb.noimg .ph{display:flex}
+  .badge{position:absolute;top:12px;left:12px;z-index:2;font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.15)}
+  .card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .card-body .type{font-size:.75rem;letter-spacing:1px;text-transform:uppercase;color:var(--green);font-weight:600}
+  .card-body h3{font-size:1.15rem;margin:6px 0 8px}
+  .card-body p{color:var(--muted);font-size:.9rem;flex:1}
+  .card-body .btn{margin-top:18px;justify-content:center}
+  .note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:26px}
+
+  /* Social */
+  .social{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .soc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+  .soc{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:500;transition:.2s}
+  .soc:hover{transform:translateY(-3px)}
+  .dot{width:12px;height:12px;border-radius:50%;flex-shrink:0}
+  .soc small{display:block;color:var(--muted);font-size:.75rem;font-weight:400}
+  .yt:hover{border-color:#ff3d3d}.tg:hover{border-color:#2aa3e0}.wa:hover{border-color:#25d366}
+  .ig:hover{border-color:#e1306c}.fb:hover{border-color:#1877f2}.xx:hover{border-color:#ffffff}
+
+  /* Disclaimer */
+  .disc{border:1px solid rgba(245,130,32,.5);background:linear-gradient(180deg,rgba(245,130,32,.08),rgba(245,130,32,.02));border-radius:16px;padding:30px}
+  .disc h2{font-size:1.35rem;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .disc ul{padding-left:20px;color:#cfd7ea;font-size:.93rem}
+  .disc li{margin:7px 0}
+  .disc .te-block{margin-top:20px;padding-top:18px;border-top:1px dashed var(--line);color:#cfd7ea;font-size:1rem;line-height:1.8}
+  .disc strong{color:var(--text)}
+
+  footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:.85rem}
+  footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="images/logo.png" alt="Swapna Sonu Fin Talks logo">Swapna Sonu <span>Fin Talks</span></a>
+    <nav class="nav-links">
+      <a href="#products">Courses & eBooks</a>
+      <a href="#follow">Follow Us</a>
+      <a href="#disclaimer">Disclaimer</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="chart-bg" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+    <polyline fill="none" stroke="#f58220" stroke-width="3" points="0,140 80,120 160,128 240,95 320,105 400,70 480,82 560,55 640,66 720,40 800,52 880,30 960,44 1040,20 1120,28 1200,8"/>
+  </svg>
+  <div class="wrap">
+    <img class="hero-logo" src="images/logo.png" alt="Swapna Sonu Fin Talks">
+    <div class="tag">📈 Telugu Stock Market Education</div>
+    <h1>Learn the Stock Market<br><span>in Telugu</span></h1>
+    <p class="te">Swapna Sonu Fin Talks నుండి స్టాక్ మార్కెట్ కోర్సులు మరియు eBooks — సులభమైన తెలుగులో, step-by-step గా నేర్చుకోండి.</p>
+    <a href="#products" class="btn btn-gold">View Courses & eBooks →</a>
+    <a href="https://www.youtube.com/@SwapnaSonuFinTalks" target="_blank" rel="noopener" class="btn btn-ghost">▶ YouTube Channel</a>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our Courses & eBooks</h2>
+      <p class="te">ప్రస్తుతం అందుబాటులో ఉన్న మా డిజిటల్ ప్రొడక్ట్స్</p>
+    </div>
+
+    <div class="grid">
+      <!-- Course 1 -->
+      <div class="card">
+        <div class="thumb wide">
+          <span class="badge">Udemy</span>
+          <img src="images/candlestick-course.jpg" alt="Candlestick Mastery Course in Telugu" onerror="this.parentNode.classList.add('noimg');this.remove()">
+          <div class="ph">Candlestick Mastery<br>Course in Telugu</div>
+        </div>
+        <div class="card-body">
+          <span class="type">Video Course</span>
+          <h3>Candlestick Mastery Course in Telugu</h3>
+          <p class="te">క్యాండిల్‌స్టిక్ ప్యాటర్న్స్‌ని బేసిక్స్ నుండి పూర్తిగా తెలుగులో నేర్చుకోండి.</p>
+          <a class="btn btn-gold" href="https://www.udemy.com/course/candlestick-mastery-course-in-telugu/?couponCode=SWAPNASONU" target="_blank" rel="noopener">Enroll on Udemy →</a>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="card">
+        <div class="thumb wide">
+          <span class="badge">SuperProfile</span>
+          <img src="images/mindset-course.jpg" alt="The Trader's Mindset Mastery course in Telugu" onerror="this.parentNode.classList.add('noimg');this.remove()">
+          <div class="ph">The Trader's Mindset<br>Mastery</div>
+        </div>
+        <div class="card-body">
+          <span class="type">Video Course</span>
+          <h3>The Trader's Mindset Mastery course in Telugu</h3>
+          <p class="te">ట్రేడింగ్ సైకాలజీ — డిసిప్లిన్, ఎమోషన్ కంట్రోల్ మరియు సరైన మైండ్‌సెట్ నేర్చుకోండి.</p>
+          <a class="btn btn-gold" href="https://superprofile.bio/course/TheTradersMindsetMastery" target="_blank" rel="noopener">Get the Course →</a>
+        </div>
+      </div>
+
+      <!-- eBook -->
+      <div class="card">
+        <div class="thumb wide">
+          <span class="badge">SuperProfile</span>
+          <img src="images/candlestick-ebook.jpg" alt="Candlestick Mastery Telugu eBook cover" onerror="this.parentNode.classList.add('noimg');this.remove()">
+          <div class="ph">Candlestick Mastery<br>Telugu eBook</div>
+        </div>
+        <div class="card-body">
+          <span class="type">eBook</span>
+          <h3>Candlestick Mastery Telugu eBook</h3>
+          <p class="te">స్టాక్ మార్కెట్ ని శాసించే క్యాండిల్స్ రహస్యాలు — పూర్తి తెలుగు eBook.</p>
+          <a class="btn btn-gold" href="https://superprofile.bio/vp/candlestick-mastery-telugu-ebook" target="_blank" rel="noopener">Buy the eBook →</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">Purchases happen on the respective platforms (Udemy / SuperProfile). This website only lists our products.</p>
+  </div>
+</section>
+
+<section id="follow" class="social">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>🌐 Follow Swapna Sonu Fin Talks</h2>
+      <p class="te">రోజువారీ updates మరియు free videos కోసం మమ్మల్ని follow అవ్వండి</p>
+    </div>
+    <div class="soc-grid">
+      <a class="soc yt" href="https://www.youtube.com/@SwapnaSonuFinTalks" target="_blank" rel="noopener"><span class="dot" style="background:#ff3d3d"></span><div>YouTube<small>@SwapnaSonuFinTalks</small></div></a>
+      <a class="soc tg" href="https://t.me/SwapnaSonuFinTalks" target="_blank" rel="noopener"><span class="dot" style="background:#2aa3e0"></span><div>Telegram<small>SwapnaSonuFinTalks</small></div></a>
+      <a class="soc wa" href="https://whatsapp.com/channel/0029VbCEDnh6hENtRYgSiC1l" target="_blank" rel="noopener"><span class="dot" style="background:#25d366"></span><div>WhatsApp<small>Channel</small></div></a>
+      <a class="soc ig" href="https://www.instagram.com/swapnasonufintalks" target="_blank" rel="noopener"><span class="dot" style="background:#e1306c"></span><div>Instagram<small>@swapnasonufintalks</small></div></a>
+      <a class="soc fb" href="https://www.facebook.com/SwapnaSonuFinTalks" target="_blank" rel="noopener"><span class="dot" style="background:#1877f2"></span><div>Facebook<small>SwapnaSonuFinTalks</small></div></a>
+      <a class="soc xx" href="https://x.com/SwapnaSonuFT" target="_blank" rel="noopener"><span class="dot" style="background:#ffffff"></span><div>X (Twitter)<small>@SwapnaSonuFT</small></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="disclaimer">
+  <div class="wrap">
+    <div class="disc">
+      <h2>⚠️ SEBI Disclaimer</h2>
+      <ul>
+        <li><strong>Swapna Sonu Fin Talks is NOT a SEBI registered Investment Adviser or Research Analyst.</strong></li>
+        <li>All our courses, eBooks, videos and social media content are strictly for <strong>educational purposes only</strong>.</li>
+        <li>We do <strong>not</strong> provide any buy or sell tips, stock recommendations, calls, or investment/trading advice in any of our courses or eBooks.</li>
+        <li>Investments and trading in the securities market are subject to market risks. Read all related documents carefully before investing.</li>
+        <li>Examples, charts and stocks shown are only for learning; they are not recommendations. Past performance does not guarantee future results.</li>
+        <li>Please consult a SEBI registered investment adviser before making any investment or trading decision. You are solely responsible for your own decisions and any profit or loss.</li>
+      </ul>
+      <div class="te-block te">
+        <strong>గమనిక:</strong> Swapna Sonu Fin Talks SEBI రిజిస్టర్డ్ ఇన్వెస్ట్‌మెంట్ అడ్వైజర్ లేదా రీసెర్చ్ అనలిస్ట్ కాదు. మా కోర్సులు మరియు eBooks లో ఎలాంటి buy లేదా sell tips ఇవ్వబడవు. ఇవి కేవలం విద్యా (educational) ప్రయోజనం కోసం మాత్రమే. స్టాక్ మార్కెట్ పెట్టుబడులు మార్కెట్ రిస్క్‌లకు లోబడి ఉంటాయి. ఏదైనా పెట్టుబడి నిర్ణయం తీసుకునే ముందు SEBI రిజిస్టర్డ్ అడ్వైజర్‌ని సంప్రదించండి.
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr">2026</span> Swapna Sonu Creations · <a href="https://swapnasonucreations.com">swapnasonucreations.com</a><br>
+    Educational content only. No buy/sell recommendations.
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>

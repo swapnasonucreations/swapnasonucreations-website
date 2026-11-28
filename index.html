@@ -20,7 +20,7 @@
   (function(){
     var t = null;
     try { t = localStorage.getItem('ssft-theme'); } catch(e){}
-    if(!t){ t = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark'; }
+    if(t !== 'light' && t !== 'dark'){ t = 'dark'; }
     document.documentElement.setAttribute('data-theme', t);
   })();
 </script>
